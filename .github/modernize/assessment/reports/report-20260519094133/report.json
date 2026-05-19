@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "analysisTool": "appcat",
+    "analysisStartTime": "2026-05-19T09:41:33Z",
+    "analysisStatus": "failed",
+    "source": "Solution",
+    "target": "Any",
+    "privacyMode": "Restricted"
+  },
+  "issues": [
+    {
+      "id": "APPCAT-BUILD-IMPORT-001",
+      "title": "WebForms MSBuild targets not available in Linux SDK",
+      "severity": "High",
+      "details": "AppCAT failed to load eShopLegacyWebForms.csproj because Microsoft.WebApplication.targets was not found at /usr/share/dotnet/sdk/10.0.201/Microsoft/VisualStudio/v18.0/WebApplications/Microsoft.WebApplication.targets.",
+      "recommendation": "Run assessment in a Windows build environment with Visual Studio WebApplication targets installed."
+    }
+  ]
+}
